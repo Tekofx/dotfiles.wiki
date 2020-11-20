@@ -1,6 +1,6 @@
 Welcome to the wiki!
 
-#Index:
+# Index
 
 [Basic Configuration](Basic_Configuration.md)
 
