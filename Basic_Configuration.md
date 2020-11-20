@@ -81,6 +81,11 @@ Copy configs
 cp -r ~/bin/dotfiles/.config/alacritty ~/.config
 ```
 ### Themes
+Dependencies:
+```
+sudo pacman -S python-yaml 
+``` 
+
 To change a theme run:
 
 ```
