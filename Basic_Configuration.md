@@ -67,19 +67,6 @@ touch ~/.xprofile
 echo setxkbmap es & >> ~/.xprofile
 ```
 
-
-## Alacritty configuration
-Install nerd-fonts
-
-```
-yay S nerd-fonts-ubuntu-mono
-```
-
-Copy configs
-
-```
-cp -r ~/bin/dotfiles/.config/alacritty ~/.config
-```
 ### Themes
 Dependencies:
 ```
