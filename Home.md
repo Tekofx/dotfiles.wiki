@@ -1,11 +1,6 @@
-Welcome to the wiki!
+# dotfiles 
+> Configuration files of my Arch installation
 
-# Index
+## Usage 
+> Clone this repo and copy the configs you like
 
-[Basic Configuration](Basic_Configuration.md)
-
-[Neovim](Neovim_.md)
-
-[Terminal Utilities](Terminal_Utilities.md)
-
-[Customization](Customization.md)
