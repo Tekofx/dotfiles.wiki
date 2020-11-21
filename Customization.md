@@ -1,14 +1,6 @@
 ## Gtk
 Download a gtk3-theme and a icons and move them to /usr/share/themes and /usr/share/icons. When you log in next times changes should be visible
 
-## Qtile
-Create a config.json file in ~/.config/qtile and write in it:
-
-```
-{"theme": "material-ocean"}
-```
-
-or the theme you want to apply
 
 ## Picom
 ```
