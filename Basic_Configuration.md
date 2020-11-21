@@ -19,6 +19,12 @@ cd ~/bin/yay
 makepkg -si
 ```
 
+Install a bunch of useful programs such as alacritty, rofi, feh, pulseaudio, pavucontrol and thunar:
+
+```
+sudo pacman -S alacritty rofi feh pulseaudio pavucontrol thunar
+```
+
 
 Clone this repo on bin
 
@@ -27,29 +33,6 @@ git clone https://github.com/tekofx/dotfiles.git ~/bin/dotfiles
 ```
 
 
-## Qtile configuration
-Change keybord layout to spanish:
-
-```
-setxkbmap es
-```
-
-If you want to make it permanent, go to [Xprofile](#Xprofile)
-
-Install a bunch of useful programs such as alacritty, rofi, feh, pulseaudio, pavucontrol and thunar:
-
-```
-sudo pacman -S alacritty rofi feh pulseaudio pavucontrol thunar
-```
-
-Clone this repo and cp ~/bin/dotfiles/.config/qtile to ~/.config/qtile
-
-```
-mkdir ~/.config/qtile
-cp /bin/dotfiles/.config/qtile ~/.config/qtile
-```
-
-Restart qtile with mod+ctrl+r
 
 
 ## Xprofile
@@ -65,17 +48,4 @@ To run commands before the windows manager starts, we need to create a file ~/.x
 ```
 touch ~/.xprofile
 echo setxkbmap es & >> ~/.xprofile
-```
-
-### Themes
-Dependencies:
-```
-sudo pacman -S python-yaml 
-``` 
-
-To change a theme run:
-
-```
-cd .config/alacritty
-./theme.py dracula
 ```
