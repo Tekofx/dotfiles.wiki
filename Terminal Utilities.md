@@ -1,26 +1,24 @@
-## Terminal utilities
-
-### Bat
+## Bat
 ```
 sudo pacman -S bat
 ```
 
-### Fzf
+## Fzf
 ```
 git clone https://github.com/junegunn/fzf.git ~/bin/fzf/
 cd ~/bin/fzf/
 ./install
 ```
 
-### Navi
+## Navi
 ```
 yay -S navi
 ```
-### Z
+## Z
 ```
 omf install z
 ```
-### Forgit
+## Forgit
 For Bash:
 ```
 git clone https://github.com/wfxr/forgit.git ~/bin/forgit
@@ -33,16 +31,16 @@ For Fish:
 omf install https://github.com/wfxr/forgit
 ```
 
-### ncdu
+## ncdu
 ```
 sudo pacman -S ncdu
 ```
 
-### exa
+## exa
 ```
 sudo pacman -S exa
 ```
-### tldr
+## tldr
 ```
 yay -S tldr
 ```

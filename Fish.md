@@ -1,4 +1,4 @@
-# Fish
+## Basic 
 Install fish:
 
 ```
@@ -17,6 +17,7 @@ If you wan to change bash for fish:
 chsh -s /usr/bin/fish
 ```
 
+## Themes
 Install themes:
 
 ```

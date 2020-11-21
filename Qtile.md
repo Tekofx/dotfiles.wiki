@@ -1,4 +1,4 @@
-# Qtile configuration
+## Basic configuration
 Change keybord layout to spanish:
 
 ```

@@ -1,7 +1,3 @@
-# Neovim
-
-
-
 ## Installation
 Install neovim:
 `sudo pacman -S neovim`

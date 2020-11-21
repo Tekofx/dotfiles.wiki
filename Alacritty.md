@@ -1,4 +1,4 @@
-# Alacritty
+## Basics
 Install alacritty:
 ```
 sudo pacman -S alacritty
