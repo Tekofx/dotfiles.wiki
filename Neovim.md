@@ -1,49 +1,6 @@
-<header>
-Neovim
-============
-</header>
+# Neovim
 
 
-
-## Keybindings
-### General use
-
-| Shortcut                                      | Action                              |
-| --------------------                          | ----------------------------------- |
-| <kbd>Space</kbd>                              | Leader Key                          |
-| <kbd>Tab</kbd>                                | Change between opened buffers       |
-| <kbd>Ctrl</kbd>+<kbd>t</kbd>                  | Open terminal                       |
-| <kbd>Space </kbd>+<kbd>s</kbd>                | Save buffer                         |
-| <kbd>Space</kbd>+<kbd>q</kbd>                 | Quit neovim                         |
-| <kbd>Alt</kbd>+<kbd>h</kbd>                   | Go to left panel                    |
-| <kbd>Alt</kbd>+<kbd>j</kbd>                   | Go to bottom panel                  |
-| <kbd>Alt</kbd>+<kbd>k</kbd>                   | Go to top panel                     |
-| <kbd>Alt</kbd>+<kbd>l</kbd>                   | Go to right panel                   |
-
-
-#### Plugins
-| Shortcut                                      | Action                              |
-| --------------------                          | ----------------------------------- |
-| <kbd>Space</kbd>+<kbd>b</kbd>                 | Toggle NerdTree                     |
-| <kbd>Space</kbd>+<kbd>p</kbd>                 | Fzf search                          |
-| <kbd>Tab</kbd>                                | Navigate between options on coc     |
-
-
-## Plugins included
-### General use
-- **NerdTree**: Tree explorer
-- **fzf**: Fuzzy finder
-- **Airline**: Status line
-- **Airline-themes**: Customize airline
-- **Coc**: Completion tool
-- **Devicons**: Icons for NerdTree
-- **Vim-auto-save**: Autosave buffer
-
-### Git
-- **Signify**: Show git info at left comlumn
-- **Fugitive**: Git commands in neovim
-- **Rhubarb**: See GitHub repo on browser
-- **Nerdtree-git-plugin**: See git info on Nerdtree
 
 ## Installation
 Install neovim:
@@ -96,6 +53,49 @@ Install clangd with:
 Add the clangd path to your PATH. If you used the command above it should be on:
 ~/.config/coc/extensions/coc-clangd-data/install/10.0.0/clangd_10.0.0/bin/
 
+
+
+
+## Keybindings
+### General use
+
+| Shortcut                                      | Action                              |
+| --------------------                          | ----------------------------------- |
+| <kbd>Space</kbd>                              | Leader Key                          |
+| <kbd>Tab</kbd>                                | Change between opened buffers       |
+| <kbd>Ctrl</kbd>+<kbd>t</kbd>                  | Open terminal                       |
+| <kbd>Space </kbd>+<kbd>s</kbd>                | Save buffer                         |
+| <kbd>Space</kbd>+<kbd>q</kbd>                 | Quit neovim                         |
+| <kbd>Alt</kbd>+<kbd>h</kbd>                   | Go to left panel                    |
+| <kbd>Alt</kbd>+<kbd>j</kbd>                   | Go to bottom panel                  |
+| <kbd>Alt</kbd>+<kbd>k</kbd>                   | Go to top panel                     |
+| <kbd>Alt</kbd>+<kbd>l</kbd>                   | Go to right panel                   |
+
+
+#### Plugins
+| Shortcut                                      | Action                              |
+| --------------------                          | ----------------------------------- |
+| <kbd>Space</kbd>+<kbd>b</kbd>                 | Toggle NerdTree                     |
+| <kbd>Space</kbd>+<kbd>p</kbd>                 | Fzf search                          |
+| <kbd>Tab</kbd>                                | Navigate between options on coc     |
+
+
+## Plugins included
+### General use
+- **NerdTree**: Tree explorer
+- **fzf**: Fuzzy finder
+- **Airline**: Status line
+- **Airline-themes**: Customize airline
+- **Coc**: Completion tool
+- **Devicons**: Icons for NerdTree
+- **Vim-auto-save**: Autosave buffer
+
+### Git
+- **Signify**: Show git info at left comlumn
+- **Fugitive**: Git commands in neovim
+- **Rhubarb**: See GitHub repo on browser
+- **Nerdtree-git-plugin**: See git info on Nerdtree
+S
 
 
 
