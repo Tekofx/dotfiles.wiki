@@ -9,6 +9,10 @@ git clone https://github.com/junegunn/fzf.git ~/bin/fzf/
 cd ~/bin/fzf/
 ./install
 ```
+## gotop
+```
+yay -S gotop
+```
 
 ## Navi
 ```
