@@ -20,3 +20,8 @@ yay -S lightdm-webkit-theme-aether
 ```
 
 To change the profile picture, we hace to move to ~ the picture we want and change it's name to .face
+
+## lxappearance
+```
+sudo pacman -S lxappearance
+```
