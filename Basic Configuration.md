@@ -10,13 +10,9 @@ Git is not installed by default:
 sudo pacman -S git
 ```
 
-Some packages need to be installed via AUR so we will install yay by cloning it in /bin (folder in which I clone repos I need to install packages)
-
+Some packages need to be installed via AUR so we will install yay with pacman:
 ```
-mkdir -p ~/bin/yay
-git clone https://aur.archlinux.org/yay.git ~/bin/yay
-cd ~/bin/yay
-makepkg -si
+sudo pacman -S yay
 ```
 
 Install a bunch of useful programs such as alacritty, rofi, feh, pulseaudio, pavucontrol and thunar:
