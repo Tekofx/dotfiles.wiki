@@ -7,7 +7,7 @@ sudo pacman -S alacritty
 Install nerd-fonts
 
 ```
-yay S nerd-fonts-ubuntu-mono
+yay -S nerd-fonts-ubuntu-mono
 ```
 
 Copy configs

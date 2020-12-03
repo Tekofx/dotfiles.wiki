@@ -1,11 +1,15 @@
 ## Installation
 Install neovim:
-`sudo pacman -S neovim`
+```
+sudo pacman -S neovim
+```
 
-Clone this repo on ~/.config/nvim by running
+Clone this repo and copy nvim setting:
 
-`git clone https://github.com/Tekofx/nvim-config.git`
-
+```
+git clone https://github.com/Tekofx/dotfiles.git
+cp -r dotfiles/.config/nvim ~/.config/
+```
 
 ## Plugin configuration
 ### Requirements
@@ -30,8 +34,9 @@ or
 
 ### Airline & Nerdtree
 This two plugins need an special font to show icons, I recommend  nerd-font-ubuntu-mono.
-You will need to change your terminal font to Meslo
-
+```
+yay -S nerd-font-ubuntu-mono
+```
 
 ### Coc
 
